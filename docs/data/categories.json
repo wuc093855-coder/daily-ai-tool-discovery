@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T15:51:58+08:00",
+  "generated_at": "2026-11-30T16:53:50+08:00",
   "categories": [
     {
       "name": "AI Agent",
-      "count": 75
+      "count": 76
     },
     {
       "name": "编程开发",
-      "count": 37
+      "count": 36
     },
     {
       "name": "图像生成",
@@ -20,7 +20,7 @@
     },
     {
       "name": "音频工具",
-      "count": 10
+      "count": 9
     },
     {
       "name": "写作办公",
