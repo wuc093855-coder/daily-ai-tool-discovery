@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T05:56:01+08:00",
+  "generated_at": "2026-12-04T09:22:58+08:00",
   "categories": [
     {
       "name": "AI Agent",
-      "count": 74
+      "count": 76
     },
     {
       "name": "编程开发",
@@ -36,11 +36,11 @@
     },
     {
       "name": "自动化",
-      "count": 17
+      "count": 16
     },
     {
       "name": "开源模型",
-      "count": 32
+      "count": 33
     },
     {
       "name": "本地工具",
