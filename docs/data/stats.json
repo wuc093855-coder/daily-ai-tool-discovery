@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T09:22:58+08:00",
+  "generated_at": "2026-12-05T16:18:26+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 210,
+  "total_tools": 211,
   "today_tools": 5,
-  "today_scanned": 131,
+  "today_scanned": 117,
   "category_counts": {
-    "开源模型": 33,
-    "图像生成": 14,
     "音频工具": 10,
-    "AI Agent": 76,
+    "图像生成": 14,
     "数据分析": 6,
+    "AI Agent": 77,
+    "开源模型": 33,
     "自动化": 16,
     "商业与营销": 2,
     "编程开发": 38,
@@ -21,11 +21,11 @@
     "视频生成": 1
   },
   "source_counts": {
+    "GitHub": 62,
     "Hugging Face": 60,
-    "GitHub": 61,
     "Product Hunt": 89
   },
-  "open_source_ratio": 0.9919,
+  "open_source_ratio": 0.992,
   "free_ratio": 1.0,
   "top_scored": [
     {
