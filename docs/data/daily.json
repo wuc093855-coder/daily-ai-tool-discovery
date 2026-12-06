@@ -17,8 +17,384 @@
       "business": 0.1
     }
   },
-  "updated_at": "2026-12-05T16:18:26+08:00",
+  "updated_at": "2026-12-06T16:01:23+08:00",
   "days": [
+    {
+      "date": "2026-12-06",
+      "display_date": "2026年12月06日",
+      "weekday": "星期日",
+      "updated_at": "2026-12-06T16:01:23+08:00",
+      "tools": [
+        {
+          "id": "huggingface-sliderforthewin-looped-qwen4-35b-a3b",
+          "slug": "looped-qwen4-35b-a3b",
+          "name": "Looped-Qwen4-35B-A3B",
+          "original_name": "sliderforthewin/Looped-Qwen4-35B-A3B",
+          "tagline_zh": "Looped-Qwen4-35B-A3B 是一款聚焦于AI 模型、推理与应用构建的AI 模型，适合用来提升产出效率或快速验证想法。",
+          "description_zh": "Looped-Qwen4-35B-A3B 是一款聚焦于AI 模型、推理与应用构建的AI 模型，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
+          "original_description": "safetensors looped-transformer recurrent-depth qwen4 qwen4-moe sushi hibana vllm",
+          "source": "Hugging Face",
+          "source_key": "huggingface",
+          "source_url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+          "official_url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+          "repo_url": null,
+          "logo_url": null,
+          "category": "开源模型",
+          "tags": [
+            "开源模型",
+            "safetensors",
+            "looped-transformer",
+            "recurrent-depth",
+            "qwen4",
+            "qwen4-moe",
+            "sushi",
+            "hibana",
+            "vllm",
+            "mlx",
+            "base_model:Qwen/Qwen4-35B-A3B",
+            "base_model:finetune:Qwen/Qwen4-35B-A3B"
+          ],
+          "pricing_type": "open_source",
+          "is_free": null,
+          "is_open_source": true,
+          "license": null,
+          "stars": null,
+          "star_growth": null,
+          "likes": 200,
+          "trending_score": 172,
+          "published_at": "2026-12-05T00:03:40.000Z",
+          "discovered_at": "2026-12-06",
+          "updated_at": "2026-12-05T00:56:04.000Z",
+          "suitable_for": "AI 开发者、研究人员、创业团队和技术爱好者",
+          "core_features": [
+            "提供可复用的模型或推理能力",
+            "支持集成到二次开发项目",
+            "帮助快速验证 AI 应用想法"
+          ],
+          "use_cases": [
+            "模型能力评估",
+            "构建垂直 AI 应用",
+            "研究与二次开发"
+          ],
+          "pros": [],
+          "limitations": [],
+          "business_potential": "具备实际商业应用空间。开发垂直工具；商用前请确认许可证、隐私和平台条款。",
+          "monetization_ideas": [
+            "开发垂直工具",
+            "封装模型 API 服务",
+            "交付企业 AI 方案"
+          ],
+          "score_total": 78.4,
+          "score_heat": 100,
+          "score_freshness": 93.6,
+          "score_usefulness": 65.7,
+          "score_product": 75.9,
+          "score_business": 36,
+          "score_history": [
+            {
+              "date": "2026-12-06",
+              "score": 78.4
+            }
+          ],
+          "rank": 1,
+          "carried_forward": false
+        },
+        {
+          "id": "huggingface-qwen-qwen4-35b-a3b-fp8",
+          "slug": "qwen4-35b-a3b-fp8",
+          "name": "Qwen4-35B-A3B-FP8",
+          "original_name": "Qwen/Qwen4-35B-A3B-FP8",
+          "tagline_zh": "Qwen4-35B-A3B-FP8 是一款聚焦于AI 模型、推理与应用构建的AI 模型，适合用来提升产出效率或快速验证想法。",
+          "description_zh": "Qwen4-35B-A3B-FP8 是一款聚焦于AI 模型、推理与应用构建的AI 模型，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
+          "original_description": "transformers safetensors qwen4_moe image-text-to-text base_model:Qwen/Qwen4-35B-A3B base_model:quantized:Qwen/Qwen4-35B-A3B license:apache-2.0 endpoints_compatible",
+          "source": "Hugging Face",
+          "source_key": "huggingface",
+          "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+          "official_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+          "repo_url": null,
+          "logo_url": null,
+          "category": "开源模型",
+          "tags": [
+            "开源模型",
+            "transformers",
+            "safetensors",
+            "qwen4_moe",
+            "image-text-to-text",
+            "base_model:Qwen/Qwen4-35B-A3B",
+            "base_model:quantized:Qwen/Qwen4-35B-A3B",
+            "license:apache-2.0",
+            "endpoints_compatible",
+            "fp8",
+            "region:us"
+          ],
+          "pricing_type": "open_source",
+          "is_free": null,
+          "is_open_source": true,
+          "license": null,
+          "stars": null,
+          "star_growth": null,
+          "likes": 521,
+          "trending_score": 176.5,
+          "published_at": "2026-12-03T02:46:44.000Z",
+          "discovered_at": "2026-12-05",
+          "updated_at": "2026-12-04T04:11:19.000Z",
+          "suitable_for": "AI 开发者、研究人员、创业团队和技术爱好者",
+          "core_features": [
+            "提供可复用的模型或推理能力",
+            "支持集成到二次开发项目",
+            "帮助快速验证 AI 应用想法"
+          ],
+          "use_cases": [
+            "模型能力评估",
+            "构建垂直 AI 应用",
+            "研究与二次开发"
+          ],
+          "pros": [],
+          "limitations": [],
+          "business_potential": "具备实际商业应用空间。开发垂直工具；商用前请确认许可证、隐私和平台条款。",
+          "monetization_ideas": [
+            "开发垂直工具",
+            "封装模型 API 服务",
+            "交付企业 AI 方案"
+          ],
+          "score_total": 77.2,
+          "score_heat": 100,
+          "score_freshness": 84.6,
+          "score_usefulness": 62.6,
+          "score_product": 85.1,
+          "score_business": 47,
+          "score_history": [
+            {
+              "date": "2026-12-05",
+              "score": 79.1
+            },
+            {
+              "date": "2026-12-06",
+              "score": 77.2
+            }
+          ],
+          "rank": 2,
+          "carried_forward": false
+        },
+        {
+          "id": "github-alishahryar1-free-claude-code",
+          "slug": "free-claude-code",
+          "name": "free-claude-code",
+          "original_name": "Alishahryar1/free-claude-code",
+          "tagline_zh": "free-claude-code 是一款聚焦于AI 编程与开发提效的开源项目，适合用来提升产出效率或快速验证想法。",
+          "description_zh": "free-claude-code 是一款聚焦于AI 编程与开发提效的开源项目，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
+          "original_description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+          "source": "GitHub",
+          "source_key": "github",
+          "source_url": "https://github.com/Alishahryar1/free-claude-code",
+          "official_url": "https://github.com/Alishahryar1/free-claude-code",
+          "repo_url": "https://github.com/Alishahryar1/free-claude-code",
+          "logo_url": "https://avatars.githubusercontent.com/u/20476625?v=4",
+          "category": "编程开发",
+          "tags": [
+            "编程开发",
+            "Python"
+          ],
+          "pricing_type": "open_source",
+          "is_free": null,
+          "is_open_source": true,
+          "license": null,
+          "stars": 77532,
+          "star_growth": 397,
+          "likes": null,
+          "trending_score": null,
+          "published_at": null,
+          "discovered_at": "2026-08-24",
+          "updated_at": "2026-12-06T08:00:57Z",
+          "suitable_for": "开发者、独立黑客、技术团队和正在学习编程的人",
+          "core_features": [
+            "辅助生成、理解或重构代码",
+            "融入常见开发流程",
+            "减少重复开发与排错时间"
+          ],
+          "use_cases": [
+            "代码生成与审查",
+            "快速搭建原型",
+            "开发流程自动化"
+          ],
+          "pros": [],
+          "limitations": [],
+          "business_potential": "具备实际商业应用空间。更快交付网站或应用；商用前请确认许可证、隐私和平台条款。",
+          "monetization_ideas": [
+            "更快交付网站或应用",
+            "提供自动化脚本服务",
+            "承接客户定制开发"
+          ],
+          "score_total": 76,
+          "score_heat": 92.9,
+          "score_freshness": 78,
+          "score_usefulness": 69,
+          "score_product": 83,
+          "score_business": 58,
+          "score_history": [
+            {
+              "date": "2026-08-24",
+              "score": 75.9
+            },
+            {
+              "date": "2026-10-13",
+              "score": 77.9
+            },
+            {
+              "date": "2026-12-06",
+              "score": 76.0
+            }
+          ],
+          "rank": 3,
+          "carried_forward": false
+        },
+        {
+          "id": "github-niko1221-strata",
+          "slug": "strata",
+          "name": "Strata",
+          "original_name": "Niko1221/Strata",
+          "tagline_zh": "Strata 是一款聚焦于AI 模型、推理与应用构建的开源项目，适合用来提升产出效率或快速验证想法。",
+          "description_zh": "Strata 是一款聚焦于AI 模型、推理与应用构建的开源项目，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
+          "original_description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "source": "GitHub",
+          "source_key": "github",
+          "source_url": "https://github.com/Niko1221/Strata",
+          "official_url": "https://github.com/Niko1221/Strata",
+          "repo_url": "https://github.com/Niko1221/Strata",
+          "logo_url": "https://avatars.githubusercontent.com/u/86886444?v=4",
+          "category": "开源模型",
+          "tags": [
+            "开源模型",
+            "C++"
+          ],
+          "pricing_type": "open_source",
+          "is_free": null,
+          "is_open_source": true,
+          "license": "MIT",
+          "stars": 52357,
+          "star_growth": 804,
+          "likes": null,
+          "trending_score": null,
+          "published_at": null,
+          "discovered_at": "2026-12-06",
+          "updated_at": "2026-12-06T08:01:17Z",
+          "suitable_for": "AI 开发者、研究人员、创业团队和技术爱好者",
+          "core_features": [
+            "提供可复用的模型或推理能力",
+            "支持集成到二次开发项目",
+            "帮助快速验证 AI 应用想法"
+          ],
+          "use_cases": [
+            "模型能力评估",
+            "构建垂直 AI 应用",
+            "研究与二次开发"
+          ],
+          "pros": [],
+          "limitations": [],
+          "business_potential": "具备实际商业应用空间。开发垂直工具；商用前请确认许可证、隐私和平台条款。",
+          "monetization_ideas": [
+            "开发垂直工具",
+            "封装模型 API 服务",
+            "交付企业 AI 方案"
+          ],
+          "score_total": 74.8,
+          "score_heat": 99.7,
+          "score_freshness": 78,
+          "score_usefulness": 71.4,
+          "score_product": 72.8,
+          "score_business": 36,
+          "score_history": [
+            {
+              "date": "2026-12-06",
+              "score": 74.8
+            }
+          ],
+          "rank": 4,
+          "carried_forward": false
+        },
+        {
+          "id": "producthunt-agentic-video-understanding-in-gemini",
+          "slug": "agentic-video-understanding-in-gemini",
+          "name": "Google Pillowfort",
+          "original_name": "Google Pillowfort",
+          "tagline_zh": "Google Pillowfort 是一款聚焦于AI 工作流与流程自动化的AI 产品，适合用来提升产出效率或快速验证想法。",
+          "description_zh": "Google Pillowfort 是一款聚焦于AI 工作流与流程自动化的AI 产品，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
+          "original_description": "Google's AI canvas to sketch, build and edit playable games Discussion | Link",
+          "source": "Product Hunt",
+          "source_key": "producthunt",
+          "source_url": "https://www.producthunt.com/products/google",
+          "official_url": "https://www.producthunt.com/products/google",
+          "repo_url": null,
+          "logo_url": null,
+          "category": "自动化",
+          "tags": [
+            "自动化"
+          ],
+          "pricing_type": null,
+          "is_free": null,
+          "is_open_source": null,
+          "license": null,
+          "stars": null,
+          "star_growth": null,
+          "likes": null,
+          "trending_score": null,
+          "published_at": "2026-12-04T04:53:13+00:00",
+          "discovered_at": "2026-09-07",
+          "updated_at": "2026-12-06T16:01:23+08:00",
+          "suitable_for": "运营人员、独立开发者、小团队和效率爱好者",
+          "core_features": [
+            "连接工具和数据完成重复流程",
+            "减少人工操作与信息搬运",
+            "支持快速搭建自动化方案"
+          ],
+          "use_cases": [
+            "业务流程自动化",
+            "跨工具信息同步",
+            "低代码工作流搭建"
+          ],
+          "pros": [],
+          "limitations": [],
+          "business_potential": "具备实际商业应用空间。提供流程代搭建；商用前请确认许可证、隐私和平台条款。",
+          "monetization_ideas": [
+            "提供流程代搭建",
+            "交付运营自动化",
+            "售卖工作流模板"
+          ],
+          "score_total": 61.6,
+          "score_heat": 56.4,
+          "score_freshness": 89.8,
+          "score_usefulness": 56.5,
+          "score_product": 54.6,
+          "score_business": 44,
+          "score_history": [
+            {
+              "date": "2026-09-07",
+              "score": 71.4
+            },
+            {
+              "date": "2026-12-06",
+              "score": 61.6
+            }
+          ],
+          "rank": 5,
+          "carried_forward": false
+        }
+      ],
+      "source_status": {
+        "github": {
+          "ok": true,
+          "candidates": 11
+        },
+        "producthunt": {
+          "ok": true,
+          "candidates": 12
+        },
+        "huggingface": {
+          "ok": true,
+          "candidates": 95
+        }
+      }
+    },
     {
       "date": "2026-12-05",
       "display_date": "2026年12月05日",
@@ -36183,399 +36559,6 @@
         "producthunt": {
           "ok": true,
           "candidates": 23
-        },
-        "huggingface": {
-          "ok": true,
-          "candidates": 95
-        }
-      }
-    },
-    {
-      "date": "2026-09-05",
-      "display_date": "2026年09月05日",
-      "weekday": "星期六",
-      "updated_at": "2026-09-05T12:51:57+08:00",
-      "tools": [
-        {
-          "id": "github-debpalash-voicestudio",
-          "slug": "voicestudio",
-          "name": "VoiceStudio",
-          "original_name": "debpalash/VoiceStudio",
-          "tagline_zh": "VoiceStudio 是一款聚焦于AI 音频、语音与音乐处理的开源项目，适合用来提升产出效率或快速验证想法。",
-          "description_zh": "VoiceStudio 是一款聚焦于AI 音频、语音与音乐处理的开源项目，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
-          "original_description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-          "source": "GitHub",
-          "source_key": "github",
-          "source_url": "https://github.com/debpalash/VoiceStudio",
-          "official_url": "https://voicestudio.sh",
-          "repo_url": "https://github.com/debpalash/VoiceStudio",
-          "logo_url": "https://avatars.githubusercontent.com/u/4178343?v=4",
-          "category": "音频工具",
-          "tags": [
-            "音频工具",
-            "Python"
-          ],
-          "pricing_type": "open_source",
-          "is_free": null,
-          "is_open_source": true,
-          "license": "AGPL-3.0",
-          "stars": 18201,
-          "star_growth": 1345,
-          "likes": null,
-          "trending_score": null,
-          "published_at": null,
-          "discovered_at": "2026-09-03",
-          "updated_at": "2026-09-05T04:51:06Z",
-          "suitable_for": "播客主、视频创作者、配音从业者和内容团队",
-          "core_features": [
-            "处理语音或音频内容",
-            "支持转写、生成或增强场景",
-            "降低音频制作的时间成本"
-          ],
-          "use_cases": [
-            "语音转写与字幕",
-            "配音和音频增强",
-            "播客内容制作"
-          ],
-          "pros": [],
-          "limitations": [],
-          "business_potential": "具备实际商业应用空间。提供转写与配音服务；商用前请确认许可证、隐私和平台条款。",
-          "monetization_ideas": [
-            "提供转写与配音服务",
-            "承接播客后期",
-            "制作音频内容产品"
-          ],
-          "score_total": 77.8,
-          "score_heat": 100,
-          "score_freshness": 78,
-          "score_usefulness": 63.6,
-          "score_product": 74.6,
-          "score_business": 69,
-          "score_history": [
-            {
-              "date": "2026-09-03",
-              "score": 77.0
-            },
-            {
-              "date": "2026-09-04",
-              "score": 77.2
-            },
-            {
-              "date": "2026-09-05",
-              "score": 77.8
-            }
-          ],
-          "rank": 1,
-          "carried_forward": false
-        },
-        {
-          "id": "huggingface-deepseek-ai-deepseek-v4-flash-vision-exp",
-          "slug": "deepseek-v4-flash-vision-exp",
-          "name": "DeepSeek-V4-Flash-Vision-Exp",
-          "original_name": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-          "tagline_zh": "DeepSeek-V4-Flash-Vision-Exp 是一款聚焦于AI 图像生成与视觉设计的AI 模型，适合用来提升产出效率或快速验证想法。",
-          "description_zh": "DeepSeek-V4-Flash-Vision-Exp 是一款聚焦于AI 图像生成与视觉设计的AI 模型，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
-          "original_description": "transformers safetensors deepseek_v4 text-generation image-text-to-text license:mit eval-results endpoints_compatible",
-          "source": "Hugging Face",
-          "source_key": "huggingface",
-          "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-          "official_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-          "repo_url": null,
-          "logo_url": null,
-          "category": "图像生成",
-          "tags": [
-            "图像生成",
-            "transformers",
-            "safetensors",
-            "deepseek_v4",
-            "text-generation",
-            "image-text-to-text",
-            "license:mit",
-            "eval-results",
-            "endpoints_compatible",
-            "8-bit",
-            "fp8",
-            "region:us"
-          ],
-          "pricing_type": "open_source",
-          "is_free": null,
-          "is_open_source": true,
-          "license": null,
-          "stars": null,
-          "star_growth": null,
-          "likes": 612,
-          "trending_score": 567,
-          "published_at": "2026-08-31T06:16:18.000Z",
-          "discovered_at": "2026-09-01",
-          "updated_at": "2026-09-01T09:22:10.000Z",
-          "suitable_for": "设计师、自媒体创作者、电商从业者和营销团队",
-          "core_features": [
-            "生成或编辑视觉素材",
-            "加快创意方案迭代",
-            "降低设计内容的制作门槛"
-          ],
-          "use_cases": [
-            "制作电商与社媒素材",
-            "生成创意概念图",
-            "辅助品牌视觉探索"
-          ],
-          "pros": [],
-          "limitations": [],
-          "business_potential": "具备实际商业应用空间。制作电商图与社媒素材；商用前请确认许可证、隐私和平台条款。",
-          "monetization_ideas": [
-            "制作电商图与社媒素材",
-            "提供视觉设计服务",
-            "生产数字素材产品"
-          ],
-          "score_total": 76.6,
-          "score_heat": 100,
-          "score_freshness": 76.3,
-          "score_usefulness": 68.4,
-          "score_product": 80,
-          "score_business": 47,
-          "score_history": [
-            {
-              "date": "2026-09-01",
-              "score": 81.3
-            },
-            {
-              "date": "2026-09-02",
-              "score": 80.0
-            },
-            {
-              "date": "2026-09-03",
-              "score": 79.4
-            },
-            {
-              "date": "2026-09-04",
-              "score": 78.4
-            },
-            {
-              "date": "2026-09-05",
-              "score": 76.6
-            }
-          ],
-          "rank": 2,
-          "carried_forward": false
-        },
-        {
-          "id": "huggingface-ifm-k2-horizon-mova-36b-a4b",
-          "slug": "k2-horizon-mova-36b-a4b",
-          "name": "K2-Horizon-MoVA-36B-A4B",
-          "original_name": "IFM/K2-Horizon-MoVA-36B-A4B",
-          "tagline_zh": "K2-Horizon-MoVA-36B-A4B 是一款聚焦于AI 数据处理与分析的AI 模型，适合用来提升产出效率或快速验证想法。",
-          "description_zh": "K2-Horizon-MoVA-36B-A4B 是一款聚焦于AI 数据处理与分析的AI 模型，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
-          "original_description": "transformers safetensors k2_horizon text-generation k2-horizon 36b mova moe",
-          "source": "Hugging Face",
-          "source_key": "huggingface",
-          "source_url": "https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B",
-          "official_url": "https://huggingface.co/IFM/K2-Horizon-MoVA-36B-A4B",
-          "repo_url": null,
-          "logo_url": null,
-          "category": "数据分析",
-          "tags": [
-            "数据分析",
-            "transformers",
-            "safetensors",
-            "k2_horizon",
-            "text-generation",
-            "k2-horizon",
-            "36b",
-            "mova",
-            "moe",
-            "open-weights",
-            "ifm",
-            "conversational"
-          ],
-          "pricing_type": "open_source",
-          "is_free": null,
-          "is_open_source": true,
-          "license": null,
-          "stars": null,
-          "star_growth": null,
-          "likes": 158,
-          "trending_score": 153,
-          "published_at": "2026-09-01T23:01:25.000Z",
-          "discovered_at": "2026-09-05",
-          "updated_at": "2026-09-03T13:08:17.000Z",
-          "suitable_for": "分析师、产品经理、研究人员和中小企业经营者",
-          "core_features": [
-            "辅助清洗、理解或分析数据",
-            "生成可读的洞察与结果",
-            "缩短从数据到决策的路径"
-          ],
-          "use_cases": [
-            "业务数据分析",
-            "报告与看板生成",
-            "数据清洗和探索"
-          ],
-          "pros": [],
-          "limitations": [],
-          "business_potential": "具备实际商业应用空间。交付数据报告；商用前请确认许可证、隐私和平台条款。",
-          "monetization_ideas": [
-            "交付数据报告",
-            "搭建商业看板",
-            "提供分析咨询"
-          ],
-          "score_total": 75.4,
-          "score_heat": 100,
-          "score_freshness": 84.4,
-          "score_usefulness": 65.4,
-          "score_product": 75.3,
-          "score_business": 47,
-          "score_history": [
-            {
-              "date": "2026-09-05",
-              "score": 75.4
-            }
-          ],
-          "rank": 3,
-          "carried_forward": false
-        },
-        {
-          "id": "github-dietrichgebert-ponytail",
-          "slug": "ponytail",
-          "name": "ponytail",
-          "original_name": "DietrichGebert/ponytail",
-          "tagline_zh": "ponytail 是一款聚焦于AI 智能体与任务执行的开源项目，适合用来提升产出效率或快速验证想法。",
-          "description_zh": "ponytail 是一款聚焦于AI 智能体与任务执行的开源项目，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
-          "original_description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "source": "GitHub",
-          "source_key": "github",
-          "source_url": "https://github.com/DietrichGebert/ponytail",
-          "official_url": "https://ponytail.dev",
-          "repo_url": "https://github.com/DietrichGebert/ponytail",
-          "logo_url": "https://avatars.githubusercontent.com/u/137048761?v=4",
-          "category": "AI Agent",
-          "tags": [
-            "AI Agent",
-            "JavaScript"
-          ],
-          "pricing_type": "open_source",
-          "is_free": null,
-          "is_open_source": true,
-          "license": "MIT",
-          "stars": 126412,
-          "star_growth": 1679,
-          "likes": null,
-          "trending_score": null,
-          "published_at": null,
-          "discovered_at": "2026-09-03",
-          "updated_at": "2026-09-05T04:51:52Z",
-          "suitable_for": "独立开发者、运营人员、创业团队和自动化爱好者",
-          "core_features": [
-            "把复杂目标拆解为可执行步骤",
-            "连接工具完成多阶段任务",
-            "减少人工重复操作"
-          ],
-          "use_cases": [
-            "搭建垂直任务智能体",
-            "自动执行多步骤工作流",
-            "验证 Agent 产品想法"
-          ],
-          "pros": [],
-          "limitations": [],
-          "business_potential": "具备实际商业应用空间。为企业搭建行业智能体；商用前请确认许可证、隐私和平台条款。",
-          "monetization_ideas": [
-            "为企业搭建行业智能体",
-            "交付自动化工作流",
-            "封装垂直场景服务"
-          ],
-          "score_total": 74.2,
-          "score_heat": 100,
-          "score_freshness": 78,
-          "score_usefulness": 67.8,
-          "score_product": 67.1,
-          "score_business": 47,
-          "score_history": [
-            {
-              "date": "2026-09-03",
-              "score": 75.7
-            },
-            {
-              "date": "2026-09-04",
-              "score": 75.7
-            },
-            {
-              "date": "2026-09-05",
-              "score": 74.2
-            }
-          ],
-          "rank": 4,
-          "carried_forward": false
-        },
-        {
-          "id": "producthunt-clockwork",
-          "slug": "clockwork",
-          "name": "Clockwork",
-          "original_name": "Clockwork",
-          "tagline_zh": "Clockwork 是一款聚焦于AI 智能体与任务执行的AI 产品，适合用来提升产出效率或快速验证想法。",
-          "description_zh": "Clockwork 是一款聚焦于AI 智能体与任务执行的AI 产品，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
-          "original_description": "The calendar where your AI agents show up for work Discussion | Link",
-          "source": "Product Hunt",
-          "source_key": "producthunt",
-          "source_url": "https://www.producthunt.com/products/clockwork-5",
-          "official_url": "https://www.producthunt.com/products/clockwork-5",
-          "repo_url": null,
-          "logo_url": null,
-          "category": "AI Agent",
-          "tags": [
-            "AI Agent"
-          ],
-          "pricing_type": null,
-          "is_free": null,
-          "is_open_source": null,
-          "license": null,
-          "stars": null,
-          "star_growth": null,
-          "likes": null,
-          "trending_score": null,
-          "published_at": "2026-09-03T15:55:16+00:00",
-          "discovered_at": "2026-09-05",
-          "updated_at": "2026-09-05T12:51:57+08:00",
-          "suitable_for": "独立开发者、运营人员、创业团队和自动化爱好者",
-          "core_features": [
-            "把复杂目标拆解为可执行步骤",
-            "连接工具完成多阶段任务",
-            "减少人工重复操作"
-          ],
-          "use_cases": [
-            "搭建垂直任务智能体",
-            "自动执行多步骤工作流",
-            "验证 Agent 产品想法"
-          ],
-          "pros": [],
-          "limitations": [],
-          "business_potential": "具备实际商业应用空间。为企业搭建行业智能体；商用前请确认许可证、隐私和平台条款。",
-          "monetization_ideas": [
-            "为企业搭建行业智能体",
-            "交付自动化工作流",
-            "封装垂直场景服务"
-          ],
-          "score_total": 73,
-          "score_heat": 93.8,
-          "score_freshness": 92.6,
-          "score_usefulness": 64.9,
-          "score_product": 53.6,
-          "score_business": 44,
-          "score_history": [
-            {
-              "date": "2026-09-05",
-              "score": 73.0
-            }
-          ],
-          "rank": 5,
-          "carried_forward": false
-        }
-      ],
-      "source_status": {
-        "github": {
-          "ok": true,
-          "candidates": 12
-        },
-        "producthunt": {
-          "ok": true,
-          "candidates": 22
         },
         "huggingface": {
           "ok": true,
