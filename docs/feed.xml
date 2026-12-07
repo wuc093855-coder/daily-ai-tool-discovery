@@ -5,7 +5,14 @@
     <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/</link>
     <description>每天筛选 5 个真正值得关注的 AI 工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 08:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:49:05 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-07 每日 AI 工具精选</title>
+      <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
+      <guid isPermaLink="false">daily-ai-tools-2026-12-07</guid>
+      <description>今日精选：Looped-Qwen4-35B-A3B、Qwen4-35B-A3B-FP8、unsloth、Strata、Postproxy Ads</description>
+      <pubDate>Mon, 07 Dec 2026 00:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>2026-12-06 每日 AI 工具精选</title>
       <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
@@ -96,13 +103,6 @@
       <guid isPermaLink="false">daily-ai-tools-2026-11-23</guid>
       <description>今日精选：diagram-design、app-store-compliance、SenseNova-Loop-9B、Inkling-2-Mini-GGUF、Gauth Personal Study Agent</description>
       <pubDate>Mon, 23 Nov 2026 00:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026-11-22 每日 AI 工具精选</title>
-      <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
-      <guid isPermaLink="false">daily-ai-tools-2026-11-22</guid>
-      <description>今日精选：diagram-design、SenseNova-Loop-9B、app-store-compliance、Inkling-2-Mini-GGUF、Stitch Loop</description>
-      <pubDate>Sun, 22 Nov 2026 00:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
