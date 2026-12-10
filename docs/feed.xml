@@ -5,7 +5,14 @@
     <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/</link>
     <description>每天筛选 5 个真正值得关注的 AI 工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:53:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:46:47 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-10 每日 AI 工具精选</title>
+      <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
+      <guid isPermaLink="false">daily-ai-tools-2026-12-10</guid>
+      <description>今日精选：LangBot、Ideogram-4.6-dev-Comfy、Nanbeige4.3-3B、locally-uncensored、camelRun by camelAI</description>
+      <pubDate>Thu, 10 Dec 2026 00:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>2026-12-09 每日 AI 工具精选</title>
       <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
@@ -96,13 +103,6 @@
       <guid isPermaLink="false">daily-ai-tools-2026-11-26</guid>
       <description>今日精选：Ternary-Bonsai-2.5-27B-GGUF、diagram-design、app-store-compliance、ERNIE-5.5-Flash-Preview、Ottante</description>
       <pubDate>Thu, 26 Nov 2026 00:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026-11-25 每日 AI 工具精选</title>
-      <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
-      <guid isPermaLink="false">daily-ai-tools-2026-11-25</guid>
-      <description>今日精选：Ternary-Bonsai-2.5-27B-GGUF、diagram-design、app-store-compliance、ERNIE-5.5-Flash-Preview、MAGI-2</description>
-      <pubDate>Wed, 25 Nov 2026 00:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T19:53:30+08:00",
+  "generated_at": "2026-12-10T22:46:47+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 213,
+  "total_tools": 215,
   "today_tools": 5,
-  "today_scanned": 127,
+  "today_scanned": 126,
   "category_counts": {
-    "开源模型": 35,
+    "开源模型": 36,
     "数据分析": 5,
-    "商业与营销": 2,
-    "AI Agent": 79,
-    "编程开发": 37,
     "搜索研究": 9,
+    "编程开发": 37,
     "音频工具": 11,
+    "AI Agent": 80,
     "自动化": 16,
     "写作办公": 2,
     "本地工具": 3,
-    "图像生成": 13,
+    "图像生成": 14,
+    "商业与营销": 1,
     "视频生成": 1
   },
   "source_counts": {
-    "Hugging Face": 60,
+    "Hugging Face": 62,
     "GitHub": 64,
     "Product Hunt": 89
   },
-  "open_source_ratio": 0.9921,
+  "open_source_ratio": 0.9845,
   "free_ratio": 1.0,
   "top_scored": [
     {
