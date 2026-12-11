@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T22:46:47+08:00",
+  "generated_at": "2026-12-11T23:38:09+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 215,
+  "total_tools": 214,
   "today_tools": 5,
-  "today_scanned": 126,
+  "today_scanned": 130,
   "category_counts": {
     "开源模型": 36,
+    "编程开发": 36,
     "数据分析": 5,
     "搜索研究": 9,
-    "编程开发": 37,
     "音频工具": 11,
     "AI Agent": 80,
     "自动化": 16,
@@ -22,10 +22,10 @@
   },
   "source_counts": {
     "Hugging Face": 62,
-    "GitHub": 64,
+    "GitHub": 63,
     "Product Hunt": 89
   },
-  "open_source_ratio": 0.9845,
+  "open_source_ratio": 0.9844,
   "free_ratio": 1.0,
   "top_scored": [
     {
@@ -49,9 +49,9 @@
       "score": 83.8
     },
     {
-      "id": "github-alibaba-open-code-review",
-      "name": "open-code-review",
-      "score": 83.7
+      "id": "github-langbot-app-langbot",
+      "name": "LangBot",
+      "score": 83.8
     }
   ],
   "top_growth": [
