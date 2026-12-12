@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T23:38:09+08:00",
+  "generated_at": "2026-12-12T23:00:28+08:00",
   "categories": [
     {
       "name": "AI Agent",
@@ -8,7 +8,7 @@
     },
     {
       "name": "编程开发",
-      "count": 36
+      "count": 35
     },
     {
       "name": "图像生成",
@@ -20,7 +20,7 @@
     },
     {
       "name": "音频工具",
-      "count": 11
+      "count": 10
     },
     {
       "name": "写作办公",
@@ -40,7 +40,7 @@
     },
     {
       "name": "开源模型",
-      "count": 36
+      "count": 37
     },
     {
       "name": "本地工具",
@@ -48,7 +48,7 @@
     },
     {
       "name": "商业与营销",
-      "count": 1
+      "count": 2
     }
   ]
 }
