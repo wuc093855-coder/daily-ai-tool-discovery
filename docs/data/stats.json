@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T21:46:05+08:00",
+  "generated_at": "2026-12-14T22:46:54+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 212,
+  "total_tools": 213,
   "today_tools": 5,
-  "today_scanned": 124,
+  "today_scanned": 131,
   "category_counts": {
-    "编程开发": 36,
+    "编程开发": 37,
     "数据分析": 5,
-    "AI Agent": 78,
-    "自动化": 16,
+    "自动化": 15,
     "开源模型": 36,
+    "AI Agent": 78,
     "搜索研究": 9,
     "写作办公": 2,
     "本地工具": 3,
     "音频工具": 10,
-    "图像生成": 14,
+    "图像生成": 15,
     "商业与营销": 2,
     "视频生成": 1
   },
   "source_counts": {
-    "Hugging Face": 62,
-    "GitHub": 61,
+    "GitHub": 60,
+    "Hugging Face": 64,
     "Product Hunt": 89
   },
-  "open_source_ratio": 0.9841,
+  "open_source_ratio": 0.9843,
   "free_ratio": 1.0,
   "top_scored": [
     {
@@ -56,6 +56,11 @@
   ],
   "top_growth": [
     {
+      "id": "github-twobirdsfly-hentai-park",
+      "name": "Hentai-Park",
+      "growth": 3388
+    },
+    {
       "id": "github-google-ax",
       "name": "ax",
       "growth": 2305
@@ -74,11 +79,6 @@
       "id": "github-cloudflare-security-audit-skill",
       "name": "security-audit-skill",
       "growth": 2085
-    },
-    {
-      "id": "github-nvidia-auto-ontology",
-      "name": "auto-ontology",
-      "growth": 2015
     }
   ]
 }
