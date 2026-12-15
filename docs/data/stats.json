@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T22:46:54+08:00",
+  "generated_at": "2026-12-16T03:47:06+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 213,
+  "total_tools": 214,
   "today_tools": 5,
-  "today_scanned": 131,
+  "today_scanned": 129,
   "category_counts": {
     "编程开发": 37,
-    "数据分析": 5,
-    "自动化": 15,
-    "开源模型": 36,
-    "AI Agent": 78,
+    "开源模型": 37,
+    "AI Agent": 79,
     "搜索研究": 9,
     "写作办公": 2,
+    "自动化": 14,
     "本地工具": 3,
     "音频工具": 10,
-    "图像生成": 15,
+    "图像生成": 16,
+    "数据分析": 4,
     "商业与营销": 2,
     "视频生成": 1
   },
   "source_counts": {
     "GitHub": 60,
-    "Hugging Face": 64,
+    "Hugging Face": 65,
     "Product Hunt": 89
   },
-  "open_source_ratio": 0.9843,
+  "open_source_ratio": 0.9844,
   "free_ratio": 1.0,
   "top_scored": [
     {
@@ -58,7 +58,7 @@
     {
       "id": "github-twobirdsfly-hentai-park",
       "name": "Hentai-Park",
-      "growth": 3388
+      "growth": 2655
     },
     {
       "id": "github-google-ax",
