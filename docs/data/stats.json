@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T03:47:06+08:00",
+  "generated_at": "2026-12-16T19:53:26+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 214,
+  "total_tools": 216,
   "today_tools": 5,
-  "today_scanned": 129,
+  "today_scanned": 123,
   "category_counts": {
-    "编程开发": 37,
+    "编程开发": 38,
     "开源模型": 37,
-    "AI Agent": 79,
+    "AI Agent": 80,
     "搜索研究": 9,
     "写作办公": 2,
     "自动化": 14,
@@ -21,11 +21,11 @@
     "视频生成": 1
   },
   "source_counts": {
-    "GitHub": 60,
+    "GitHub": 62,
     "Hugging Face": 65,
     "Product Hunt": 89
   },
-  "open_source_ratio": 0.9844,
+  "open_source_ratio": 0.9846,
   "free_ratio": 1.0,
   "top_scored": [
     {
@@ -58,7 +58,7 @@
     {
       "id": "github-twobirdsfly-hentai-park",
       "name": "Hentai-Park",
-      "growth": 2655
+      "growth": 3388
     },
     {
       "id": "github-google-ax",
@@ -71,14 +71,14 @@
       "growth": 2297
     },
     {
+      "id": "github-heygen-com-hyperframes",
+      "name": "hyperframes",
+      "growth": 2126
+    },
+    {
       "id": "github-ifixai-ai-ifixai",
       "name": "iFixAi",
       "growth": 2109
-    },
-    {
-      "id": "github-cloudflare-security-audit-skill",
-      "name": "security-audit-skill",
-      "growth": 2085
     }
   ]
 }
