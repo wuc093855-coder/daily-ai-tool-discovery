@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T19:53:26+08:00",
+  "generated_at": "2026-12-17T14:26:21+08:00",
   "history_sufficient": true,
   "days": 90,
   "total_tools": 216,
   "today_tools": 5,
-  "today_scanned": 123,
+  "today_scanned": 127,
   "category_counts": {
     "编程开发": 38,
     "开源模型": 37,
@@ -73,7 +73,7 @@
     {
       "id": "github-heygen-com-hyperframes",
       "name": "hyperframes",
-      "growth": 2126
+      "growth": 2118
     },
     {
       "id": "github-ifixai-ai-ifixai",
