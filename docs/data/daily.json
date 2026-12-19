@@ -17,8 +17,396 @@
       "business": 0.1
     }
   },
-  "updated_at": "2026-12-18T13:48:00+08:00",
+  "updated_at": "2026-12-19T13:38:52+08:00",
   "days": [
+    {
+      "date": "2026-12-19",
+      "display_date": "2026年12月19日",
+      "weekday": "星期六",
+      "updated_at": "2026-12-19T13:38:52+08:00",
+      "tools": [
+        {
+          "id": "github-shanraisshan-claude-code-best-practice",
+          "slug": "claude-code-best-practice",
+          "name": "claude-code-best-practice",
+          "original_name": "shanraisshan/claude-code-best-practice",
+          "tagline_zh": "claude-code-best-practice 是一款聚焦于AI 智能体与任务执行的开源项目，适合用来提升产出效率或快速验证想法。",
+          "description_zh": "claude-code-best-practice 是一款聚焦于AI 智能体与任务执行的开源项目，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
+          "original_description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "source": "GitHub",
+          "source_key": "github",
+          "source_url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "official_url": "https://linkedin.com/in/shanraisshan",
+          "repo_url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "logo_url": "https://avatars.githubusercontent.com/u/11731897?v=4",
+          "category": "AI Agent",
+          "tags": [
+            "AI Agent",
+            "HTML"
+          ],
+          "pricing_type": "open_source",
+          "is_free": null,
+          "is_open_source": true,
+          "license": "MIT",
+          "stars": 73729,
+          "star_growth": 1184,
+          "likes": null,
+          "trending_score": null,
+          "published_at": null,
+          "discovered_at": "2026-12-16",
+          "updated_at": "2026-12-19T05:36:17Z",
+          "suitable_for": "独立开发者、运营人员、创业团队和自动化爱好者",
+          "core_features": [
+            "把复杂目标拆解为可执行步骤",
+            "连接工具完成多阶段任务",
+            "减少人工重复操作"
+          ],
+          "use_cases": [
+            "搭建垂直任务智能体",
+            "自动执行多步骤工作流",
+            "验证 Agent 产品想法"
+          ],
+          "pros": [],
+          "limitations": [],
+          "business_potential": "具备实际商业应用空间。为企业搭建行业智能体；商用前请确认许可证、隐私和平台条款。",
+          "monetization_ideas": [
+            "为企业搭建行业智能体",
+            "交付自动化工作流",
+            "封装垂直场景服务"
+          ],
+          "score_total": 79.7,
+          "score_heat": 100,
+          "score_freshness": 78,
+          "score_usefulness": 83.1,
+          "score_product": 62.9,
+          "score_business": 47,
+          "score_history": [
+            {
+              "date": "2026-12-16",
+              "score": 75.0
+            },
+            {
+              "date": "2026-12-17",
+              "score": 79.6
+            },
+            {
+              "date": "2026-12-18",
+              "score": 79.7
+            },
+            {
+              "date": "2026-12-19",
+              "score": 79.7
+            }
+          ],
+          "rank": 1,
+          "carried_forward": false
+        },
+        {
+          "id": "huggingface-unsloth-deepseek-v4-1-flash-1214-gguf",
+          "slug": "deepseek-v4-1-flash-1214-gguf",
+          "name": "DeepSeek-V4.1-Flash-1214-GGUF",
+          "original_name": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "tagline_zh": "DeepSeek-V4.1-Flash-1214-GGUF 是一款聚焦于AI 图像生成与视觉设计的AI 模型，适合用来提升产出效率或快速验证想法。",
+          "description_zh": "DeepSeek-V4.1-Flash-1214-GGUF 是一款聚焦于AI 图像生成与视觉设计的AI 模型，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
+          "original_description": "gguf unsloth deepseek image-text-to-text base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214 base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214 license:mit endpoints_compatible",
+          "source": "Hugging Face",
+          "source_key": "huggingface",
+          "source_url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "official_url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+          "repo_url": null,
+          "logo_url": null,
+          "category": "图像生成",
+          "tags": [
+            "图像生成",
+            "gguf",
+            "unsloth",
+            "deepseek",
+            "image-text-to-text",
+            "base_model:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "license:mit",
+            "endpoints_compatible",
+            "region:us",
+            "conversational"
+          ],
+          "pricing_type": "open_source",
+          "is_free": null,
+          "is_open_source": true,
+          "license": null,
+          "stars": null,
+          "star_growth": null,
+          "likes": 448,
+          "trending_score": 309,
+          "published_at": "2026-12-14T13:00:05.000Z",
+          "discovered_at": "2026-12-16",
+          "updated_at": "2026-12-15T02:03:48.000Z",
+          "suitable_for": "设计师、自媒体创作者、电商从业者和营销团队",
+          "core_features": [
+            "生成或编辑视觉素材",
+            "加快创意方案迭代",
+            "降低设计内容的制作门槛"
+          ],
+          "use_cases": [
+            "制作电商与社媒素材",
+            "生成创意概念图",
+            "辅助品牌视觉探索"
+          ],
+          "pros": [],
+          "limitations": [],
+          "business_potential": "具备实际商业应用空间。制作电商图与社媒素材；商用前请确认许可证、隐私和平台条款。",
+          "monetization_ideas": [
+            "制作电商图与社媒素材",
+            "提供视觉设计服务",
+            "生产数字素材产品"
+          ],
+          "score_total": 77.4,
+          "score_heat": 100,
+          "score_freshness": 77.5,
+          "score_usefulness": 63.8,
+          "score_product": 86.9,
+          "score_business": 47,
+          "score_history": [
+            {
+              "date": "2026-12-16",
+              "score": 80.0
+            },
+            {
+              "date": "2026-12-17",
+              "score": 78.4
+            },
+            {
+              "date": "2026-12-18",
+              "score": 77.3
+            },
+            {
+              "date": "2026-12-19",
+              "score": 77.4
+            }
+          ],
+          "rank": 2,
+          "carried_forward": false
+        },
+        {
+          "id": "huggingface-mistralai-nemochonk-nano-95b-a7b-preview",
+          "slug": "nemochonk-nano-95b-a7b-preview",
+          "name": "NemoChonk-Nano-95B-A7B-Preview",
+          "original_name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "tagline_zh": "NemoChonk-Nano-95B-A7B-Preview 是一款聚焦于AI 图像生成与视觉设计的AI 模型，适合用来提升产出效率或快速验证想法。",
+          "description_zh": "NemoChonk-Nano-95B-A7B-Preview 是一款聚焦于AI 图像生成与视觉设计的AI 模型，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
+          "original_description": "vLLM conversational image-text-to-text en fr de es pt",
+          "source": "Hugging Face",
+          "source_key": "huggingface",
+          "source_url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "official_url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+          "repo_url": null,
+          "logo_url": null,
+          "category": "图像生成",
+          "tags": [
+            "图像生成",
+            "vLLM",
+            "conversational",
+            "image-text-to-text",
+            "en",
+            "fr",
+            "de",
+            "es",
+            "pt",
+            "it",
+            "ja",
+            "ko"
+          ],
+          "pricing_type": "open_source",
+          "is_free": null,
+          "is_open_source": true,
+          "license": null,
+          "stars": null,
+          "star_growth": null,
+          "likes": 1515,
+          "trending_score": 1386,
+          "published_at": "2026-12-16T13:29:19.000Z",
+          "discovered_at": "2026-12-19",
+          "updated_at": "2026-12-18T17:04:27.000Z",
+          "suitable_for": "设计师、自媒体创作者、电商从业者和营销团队",
+          "core_features": [
+            "生成或编辑视觉素材",
+            "加快创意方案迭代",
+            "降低设计内容的制作门槛"
+          ],
+          "use_cases": [
+            "制作电商与社媒素材",
+            "生成创意概念图",
+            "辅助品牌视觉探索"
+          ],
+          "pros": [],
+          "limitations": [],
+          "business_potential": "具备实际商业应用空间。制作电商图与社媒素材；商用前请确认许可证、隐私和平台条款。",
+          "monetization_ideas": [
+            "制作电商图与社媒素材",
+            "提供视觉设计服务",
+            "生产数字素材产品"
+          ],
+          "score_total": 76.2,
+          "score_heat": 100,
+          "score_freshness": 87.2,
+          "score_usefulness": 63.8,
+          "score_product": 72.9,
+          "score_business": 47,
+          "score_history": [
+            {
+              "date": "2026-12-19",
+              "score": 76.2
+            }
+          ],
+          "rank": 3,
+          "carried_forward": false
+        },
+        {
+          "id": "github-obra-superpowers",
+          "slug": "superpowers",
+          "name": "superpowers",
+          "original_name": "obra/superpowers",
+          "tagline_zh": "superpowers 是一款聚焦于AI 智能体与任务执行的开源项目，适合用来提升产出效率或快速验证想法。",
+          "description_zh": "superpowers 是一款聚焦于AI 智能体与任务执行的开源项目，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
+          "original_description": "An agentic skills framework & software development methodology that works.",
+          "source": "GitHub",
+          "source_key": "github",
+          "source_url": "https://github.com/obra/superpowers",
+          "official_url": "https://github.com/obra/superpowers",
+          "repo_url": "https://github.com/obra/superpowers",
+          "logo_url": "https://avatars.githubusercontent.com/u/45416?v=4",
+          "category": "AI Agent",
+          "tags": [
+            "AI Agent",
+            "Shell"
+          ],
+          "pricing_type": "open_source",
+          "is_free": null,
+          "is_open_source": true,
+          "license": "MIT",
+          "stars": 340529,
+          "star_growth": 712,
+          "likes": null,
+          "trending_score": null,
+          "published_at": null,
+          "discovered_at": "2026-09-25",
+          "updated_at": "2026-12-19T05:38:38Z",
+          "suitable_for": "独立开发者、运营人员、创业团队和自动化爱好者",
+          "core_features": [
+            "把复杂目标拆解为可执行步骤",
+            "连接工具完成多阶段任务",
+            "减少人工重复操作"
+          ],
+          "use_cases": [
+            "搭建垂直任务智能体",
+            "自动执行多步骤工作流",
+            "验证 Agent 产品想法"
+          ],
+          "pros": [],
+          "limitations": [],
+          "business_potential": "具备实际商业应用空间。为企业搭建行业智能体；商用前请确认许可证、隐私和平台条款。",
+          "monetization_ideas": [
+            "为企业搭建行业智能体",
+            "交付自动化工作流",
+            "封装垂直场景服务"
+          ],
+          "score_total": 73.3,
+          "score_heat": 100,
+          "score_freshness": 78,
+          "score_usefulness": 65.3,
+          "score_product": 63.2,
+          "score_business": 36,
+          "score_history": [
+            {
+              "date": "2026-09-25",
+              "score": 73.3
+            },
+            {
+              "date": "2026-12-19",
+              "score": 73.3
+            }
+          ],
+          "rank": 4,
+          "carried_forward": false
+        },
+        {
+          "id": "producthunt-hebbian-rua",
+          "slug": "hebbian-rua",
+          "name": "Hebbian RUA",
+          "original_name": "Hebbian RUA",
+          "tagline_zh": "Hebbian RUA 是一款聚焦于AI 工作流与流程自动化的AI 产品，适合用来提升产出效率或快速验证想法。",
+          "description_zh": "Hebbian RUA 是一款聚焦于AI 工作流与流程自动化的AI 产品，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
+          "original_description": "The fastest, simplest way to control robots with AI Discussion | Link",
+          "source": "Product Hunt",
+          "source_key": "producthunt",
+          "source_url": "https://www.producthunt.com/products/hebbian-rua",
+          "official_url": "https://www.producthunt.com/products/hebbian-rua",
+          "repo_url": null,
+          "logo_url": null,
+          "category": "自动化",
+          "tags": [
+            "自动化"
+          ],
+          "pricing_type": null,
+          "is_free": null,
+          "is_open_source": null,
+          "license": null,
+          "stars": null,
+          "star_growth": null,
+          "likes": null,
+          "trending_score": null,
+          "published_at": "2026-12-17T15:17:01+00:00",
+          "discovered_at": "2026-12-19",
+          "updated_at": "2026-12-19T13:38:52+08:00",
+          "suitable_for": "运营人员、独立开发者、小团队和效率爱好者",
+          "core_features": [
+            "连接工具和数据完成重复流程",
+            "减少人工操作与信息搬运",
+            "支持快速搭建自动化方案"
+          ],
+          "use_cases": [
+            "业务流程自动化",
+            "跨工具信息同步",
+            "低代码工作流搭建"
+          ],
+          "pros": [],
+          "limitations": [],
+          "business_potential": "具备实际商业应用空间。提供流程代搭建；商用前请确认许可证、隐私和平台条款。",
+          "monetization_ideas": [
+            "提供流程代搭建",
+            "交付运营自动化",
+            "售卖工作流模板"
+          ],
+          "score_total": 71.1,
+          "score_heat": 93.8,
+          "score_freshness": 92.3,
+          "score_usefulness": 55.9,
+          "score_product": 53.7,
+          "score_business": 44,
+          "score_history": [
+            {
+              "date": "2026-12-19",
+              "score": 71.1
+            }
+          ],
+          "rank": 5,
+          "carried_forward": false
+        }
+      ],
+      "source_status": {
+        "github": {
+          "ok": true,
+          "candidates": 12
+        },
+        "producthunt": {
+          "ok": true,
+          "candidates": 25
+        },
+        "huggingface": {
+          "ok": true,
+          "candidates": 95
+        }
+      }
+    },
     {
       "date": "2026-12-18",
       "display_date": "2026年12月18日",
@@ -36068,411 +36456,6 @@
             {
               "date": "2026-09-18",
               "score": 71.1
-            }
-          ],
-          "rank": 5,
-          "carried_forward": false
-        }
-      ],
-      "source_status": {
-        "github": {
-          "ok": true,
-          "candidates": 14
-        },
-        "producthunt": {
-          "ok": true,
-          "candidates": 18
-        },
-        "huggingface": {
-          "ok": true,
-          "candidates": 95
-        }
-      }
-    },
-    {
-      "date": "2026-09-17",
-      "display_date": "2026年09月17日",
-      "weekday": "星期四",
-      "updated_at": "2026-09-17T13:12:17+08:00",
-      "tools": [
-        {
-          "id": "github-alibaba-open-code-review",
-          "slug": "open-code-review",
-          "name": "open-code-review",
-          "original_name": "alibaba/open-code-review",
-          "tagline_zh": "open-code-review 是一款聚焦于AI 编程与开发提效的开源项目，适合用来提升产出效率或快速验证想法。",
-          "description_zh": "open-code-review 是一款聚焦于AI 编程与开发提效的开源项目，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
-          "original_description": "Fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "source": "GitHub",
-          "source_key": "github",
-          "source_url": "https://github.com/alibaba/open-code-review",
-          "official_url": "https://open-codereview.ai",
-          "repo_url": "https://github.com/alibaba/open-code-review",
-          "logo_url": "https://avatars.githubusercontent.com/u/1961952?v=4",
-          "category": "编程开发",
-          "tags": [
-            "编程开发",
-            "Go"
-          ],
-          "pricing_type": "open_source",
-          "is_free": null,
-          "is_open_source": true,
-          "license": "Apache-2.0",
-          "stars": 32530,
-          "star_growth": 3231,
-          "likes": null,
-          "trending_score": null,
-          "published_at": null,
-          "discovered_at": "2026-07-27",
-          "updated_at": "2026-09-17T05:12:07Z",
-          "suitable_for": "开发者、独立黑客、技术团队和正在学习编程的人",
-          "core_features": [
-            "辅助生成、理解或重构代码",
-            "融入常见开发流程",
-            "减少重复开发与排错时间"
-          ],
-          "use_cases": [
-            "代码生成与审查",
-            "快速搭建原型",
-            "开发流程自动化"
-          ],
-          "pros": [],
-          "limitations": [],
-          "business_potential": "具备实际商业应用空间。更快交付网站或应用；商用前请确认许可证、隐私和平台条款。",
-          "monetization_ideas": [
-            "更快交付网站或应用",
-            "提供自动化脚本服务",
-            "承接客户定制开发"
-          ],
-          "score_total": 83.8,
-          "score_heat": 100,
-          "score_freshness": 78,
-          "score_usefulness": 87,
-          "score_product": 83,
-          "score_business": 47,
-          "score_history": [
-            {
-              "date": "2026-07-27",
-              "score": 83.5
-            },
-            {
-              "date": "2026-07-28",
-              "score": 83.5
-            },
-            {
-              "date": "2026-07-30",
-              "score": 78.6
-            },
-            {
-              "date": "2026-09-14",
-              "score": 81.3
-            },
-            {
-              "date": "2026-09-16",
-              "score": 83.8
-            },
-            {
-              "date": "2026-09-17",
-              "score": 83.8
-            }
-          ],
-          "rank": 1,
-          "carried_forward": false
-        },
-        {
-          "id": "github-tencent-weknora",
-          "slug": "weknora",
-          "name": "WeKnora",
-          "original_name": "Tencent/WeKnora",
-          "tagline_zh": "WeKnora 是一款聚焦于AI 搜索、研究与知识管理的开源项目，适合用来提升产出效率或快速验证想法。",
-          "description_zh": "WeKnora 是一款聚焦于AI 搜索、研究与知识管理的开源项目，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
-          "original_description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
-          "source": "GitHub",
-          "source_key": "github",
-          "source_url": "https://github.com/Tencent/WeKnora",
-          "official_url": "https://weknora.weixin.qq.com",
-          "repo_url": "https://github.com/Tencent/WeKnora",
-          "logo_url": "https://avatars.githubusercontent.com/u/18461506?v=4",
-          "category": "搜索研究",
-          "tags": [
-            "搜索研究",
-            "Go"
-          ],
-          "pricing_type": "open_source",
-          "is_free": null,
-          "is_open_source": true,
-          "license": null,
-          "stars": 25577,
-          "star_growth": 1197,
-          "likes": null,
-          "trending_score": null,
-          "published_at": null,
-          "discovered_at": "2026-09-17",
-          "updated_at": "2026-09-17T05:09:40Z",
-          "suitable_for": "研究人员、学生、知识工作者和咨询团队",
-          "core_features": [
-            "检索并整理分散信息",
-            "对文档或知识库进行问答",
-            "提高研究与阅读效率"
-          ],
-          "use_cases": [
-            "行业与竞品研究",
-            "私有知识库问答",
-            "长文档快速理解"
-          ],
-          "pros": [],
-          "limitations": [],
-          "business_potential": "具备实际商业应用空间。交付研究报告；商用前请确认许可证、隐私和平台条款。",
-          "monetization_ideas": [
-            "交付研究报告",
-            "搭建企业知识库",
-            "提供资料整理服务"
-          ],
-          "score_total": 81,
-          "score_heat": 100,
-          "score_freshness": 78,
-          "score_usefulness": 87.7,
-          "score_product": 70.1,
-          "score_business": 36,
-          "score_history": [
-            {
-              "date": "2026-09-17",
-              "score": 81.0
-            }
-          ],
-          "rank": 2,
-          "carried_forward": false
-        },
-        {
-          "id": "huggingface-agnes-ai-agnes-3-0-flash",
-          "slug": "agnes-3-0-flash",
-          "name": "Agnes-3.0-Flash",
-          "original_name": "Agnes-AI/Agnes-3.0-Flash",
-          "tagline_zh": "Agnes-3.0-Flash 是一款聚焦于AI 编程与开发提效的AI 模型，适合用来提升产出效率或快速验证想法。",
-          "description_zh": "Agnes-3.0-Flash 是一款聚焦于AI 编程与开发提效的AI 模型，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
-          "original_description": "transformers safetensors agnes text-generation agnes-ai reasoning multimodal long-context",
-          "source": "Hugging Face",
-          "source_key": "huggingface",
-          "source_url": "https://huggingface.co/Agnes-AI/Agnes-3.0-Flash",
-          "official_url": "https://huggingface.co/Agnes-AI/Agnes-3.0-Flash",
-          "repo_url": null,
-          "logo_url": null,
-          "category": "编程开发",
-          "tags": [
-            "编程开发",
-            "transformers",
-            "safetensors",
-            "agnes",
-            "text-generation",
-            "agnes-ai",
-            "reasoning",
-            "multimodal",
-            "long-context",
-            "hybrid-attention",
-            "image-text-to-text",
-            "conversational"
-          ],
-          "pricing_type": "open_source",
-          "is_free": null,
-          "is_open_source": true,
-          "license": null,
-          "stars": null,
-          "star_growth": null,
-          "likes": 199,
-          "trending_score": 195,
-          "published_at": "2026-09-11T15:50:11.000Z",
-          "discovered_at": "2026-09-13",
-          "updated_at": "2026-09-16T09:51:27.000Z",
-          "suitable_for": "开发者、独立黑客、技术团队和正在学习编程的人",
-          "core_features": [
-            "辅助生成、理解或重构代码",
-            "融入常见开发流程",
-            "减少重复开发与排错时间"
-          ],
-          "use_cases": [
-            "代码生成与审查",
-            "快速搭建原型",
-            "开发流程自动化"
-          ],
-          "pros": [],
-          "limitations": [],
-          "business_potential": "具备实际商业应用空间。更快交付网站或应用；商用前请确认许可证、隐私和平台条款。",
-          "monetization_ideas": [
-            "更快交付网站或应用",
-            "提供自动化脚本服务",
-            "承接客户定制开发"
-          ],
-          "score_total": 79.6,
-          "score_heat": 100,
-          "score_freshness": 73.3,
-          "score_usefulness": 75.4,
-          "score_product": 76.9,
-          "score_business": 58,
-          "score_history": [
-            {
-              "date": "2026-09-13",
-              "score": 81.8
-            },
-            {
-              "date": "2026-09-14",
-              "score": 82.5
-            },
-            {
-              "date": "2026-09-15",
-              "score": 81.5
-            },
-            {
-              "date": "2026-09-16",
-              "score": 80.6
-            },
-            {
-              "date": "2026-09-17",
-              "score": 79.6
-            }
-          ],
-          "rank": 3,
-          "carried_forward": false
-        },
-        {
-          "id": "huggingface-dealignai-deepseek-v4-1-flash-uncensored-fp8",
-          "slug": "deepseek-v4-1-flash-uncensored-fp8",
-          "name": "DeepSeek-V4.1-Flash-UNCENSORED-FP8",
-          "original_name": "dealignai/DeepSeek-V4.1-Flash-UNCENSORED-FP8",
-          "tagline_zh": "DeepSeek-V4.1-Flash-UNCENSORED-FP8 是一款聚焦于AI 模型、推理与应用构建的AI 模型，适合用来提升产出效率或快速验证想法。",
-          "description_zh": "DeepSeek-V4.1-Flash-UNCENSORED-FP8 是一款聚焦于AI 模型、推理与应用构建的AI 模型，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
-          "original_description": "transformers safetensors deepseek_v41 text-generation deepseek deepseek-v4.1 abliterated uncensored",
-          "source": "Hugging Face",
-          "source_key": "huggingface",
-          "source_url": "https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-UNCENSORED-FP8",
-          "official_url": "https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-UNCENSORED-FP8",
-          "repo_url": null,
-          "logo_url": null,
-          "category": "开源模型",
-          "tags": [
-            "开源模型",
-            "transformers",
-            "safetensors",
-            "deepseek_v41",
-            "text-generation",
-            "deepseek",
-            "deepseek-v4.1",
-            "abliterated",
-            "uncensored",
-            "crack",
-            "multimodal",
-            "moe"
-          ],
-          "pricing_type": "open_source",
-          "is_free": null,
-          "is_open_source": true,
-          "license": null,
-          "stars": null,
-          "star_growth": null,
-          "likes": 235,
-          "trending_score": 205,
-          "published_at": "2026-09-10T21:02:04.000Z",
-          "discovered_at": "2026-09-15",
-          "updated_at": "2026-09-11T21:11:08.000Z",
-          "suitable_for": "AI 开发者、研究人员、创业团队和技术爱好者",
-          "core_features": [
-            "提供可复用的模型或推理能力",
-            "支持集成到二次开发项目",
-            "帮助快速验证 AI 应用想法"
-          ],
-          "use_cases": [
-            "模型能力评估",
-            "构建垂直 AI 应用",
-            "研究与二次开发"
-          ],
-          "pros": [],
-          "limitations": [],
-          "business_potential": "具备实际商业应用空间。开发垂直工具；商用前请确认许可证、隐私和平台条款。",
-          "monetization_ideas": [
-            "开发垂直工具",
-            "封装模型 API 服务",
-            "交付企业 AI 方案"
-          ],
-          "score_total": 78.1,
-          "score_heat": 100,
-          "score_freshness": 69.6,
-          "score_usefulness": 76.1,
-          "score_product": 78,
-          "score_business": 47,
-          "score_history": [
-            {
-              "date": "2026-09-15",
-              "score": 80.1
-            },
-            {
-              "date": "2026-09-16",
-              "score": 78.2
-            },
-            {
-              "date": "2026-09-17",
-              "score": 78.1
-            }
-          ],
-          "rank": 4,
-          "carried_forward": false
-        },
-        {
-          "id": "producthunt-appwrite-2-0",
-          "slug": "appwrite-2-0",
-          "name": "Appwrite 2.0",
-          "original_name": "Appwrite 2.0",
-          "tagline_zh": "Appwrite 2.0 是一款聚焦于AI 智能体与任务执行的AI 产品，适合用来提升产出效率或快速验证想法。",
-          "description_zh": "Appwrite 2.0 是一款聚焦于AI 智能体与任务执行的AI 产品，适合用来提升产出效率或快速验证想法。 当前入选依据包括平台趋势、时效性、AI 相关度与实际应用潜力。",
-          "original_description": "The open-source cloud for agents and developers Discussion | Link",
-          "source": "Product Hunt",
-          "source_key": "producthunt",
-          "source_url": "https://www.producthunt.com/products/appwrite",
-          "official_url": "https://www.producthunt.com/products/appwrite",
-          "repo_url": null,
-          "logo_url": null,
-          "category": "AI Agent",
-          "tags": [
-            "AI Agent"
-          ],
-          "pricing_type": null,
-          "is_free": null,
-          "is_open_source": null,
-          "license": null,
-          "stars": null,
-          "star_growth": null,
-          "likes": null,
-          "trending_score": null,
-          "published_at": "2026-09-15T09:56:57+00:00",
-          "discovered_at": "2026-09-17",
-          "updated_at": "2026-09-17T13:12:17+08:00",
-          "suitable_for": "独立开发者、运营人员、创业团队和自动化爱好者",
-          "core_features": [
-            "把复杂目标拆解为可执行步骤",
-            "连接工具完成多阶段任务",
-            "减少人工重复操作"
-          ],
-          "use_cases": [
-            "搭建垂直任务智能体",
-            "自动执行多步骤工作流",
-            "验证 Agent 产品想法"
-          ],
-          "pros": [],
-          "limitations": [],
-          "business_potential": "具备实际商业应用空间。为企业搭建行业智能体；商用前请确认许可证、隐私和平台条款。",
-          "monetization_ideas": [
-            "为企业搭建行业智能体",
-            "交付自动化工作流",
-            "封装垂直场景服务"
-          ],
-          "score_total": 66.9,
-          "score_heat": 78.4,
-          "score_freshness": 91.3,
-          "score_usefulness": 55.6,
-          "score_product": 53.2,
-          "score_business": 44,
-          "score_history": [
-            {
-              "date": "2026-09-17",
-              "score": 66.9
             }
           ],
           "rank": 5,
