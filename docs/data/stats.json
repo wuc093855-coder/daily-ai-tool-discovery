@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:31:20+08:00",
+  "generated_at": "2026-12-21T14:07:06+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 219,
+  "total_tools": 218,
   "today_tools": 5,
-  "today_scanned": 136,
+  "today_scanned": 132,
   "category_counts": {
-    "编程开发": 37,
     "AI Agent": 80,
     "开源模型": 38,
     "写作办公": 2,
     "搜索研究": 8,
+    "编程开发": 36,
     "自动化": 15,
     "本地工具": 3,
     "音频工具": 12,
@@ -22,10 +22,10 @@
   },
   "source_counts": {
     "GitHub": 63,
-    "Hugging Face": 67,
+    "Hugging Face": 66,
     "Product Hunt": 89
   },
-  "open_source_ratio": 0.9851,
+  "open_source_ratio": 0.985,
   "free_ratio": 1.0,
   "top_scored": [
     {
@@ -66,11 +66,6 @@
       "growth": 2305
     },
     {
-      "id": "github-debpalash-voicestudio",
-      "name": "VoiceStudio",
-      "growth": 2297
-    },
-    {
       "id": "github-heygen-com-hyperframes",
       "name": "hyperframes",
       "growth": 2118
@@ -79,6 +74,11 @@
       "id": "github-ifixai-ai-ifixai",
       "name": "iFixAi",
       "growth": 2109
+    },
+    {
+      "id": "github-cloudflare-security-audit-skill",
+      "name": "security-audit-skill",
+      "growth": 2085
     }
   ]
 }
