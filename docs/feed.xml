@@ -5,7 +5,14 @@
     <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/</link>
     <description>每天筛选 5 个真正值得关注的 AI 工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:07:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:57:35 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-22 每日 AI 工具精选</title>
+      <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
+      <guid isPermaLink="false">daily-ai-tools-2026-12-22</guid>
+      <description>今日精选：agentic-awesome-skills、Nemotron-Labs-Cascade-3-30B-A3B、VoiceStudio、Minimax-h3_Singularity_V3、Lomra</description>
+      <pubDate>Tue, 22 Dec 2026 00:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>2026-12-21 每日 AI 工具精选</title>
       <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
@@ -96,13 +103,6 @@
       <guid isPermaLink="false">daily-ai-tools-2026-12-08</guid>
       <description>今日精选：ruflo、cohere-transcribe-2.0、unsloth、Looped-Qwen4-35B-A3B、Callhome by Casco</description>
       <pubDate>Tue, 08 Dec 2026 00:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026-12-07 每日 AI 工具精选</title>
-      <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
-      <guid isPermaLink="false">daily-ai-tools-2026-12-07</guid>
-      <description>今日精选：Looped-Qwen4-35B-A3B、Qwen4-35B-A3B-FP8、unsloth、Strata、Postproxy Ads</description>
-      <pubDate>Mon, 07 Dec 2026 00:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
