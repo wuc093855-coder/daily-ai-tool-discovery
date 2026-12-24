@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T14:26:08+08:00",
+  "generated_at": "2026-12-24T14:36:43+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 216,
+  "total_tools": 214,
   "today_tools": 5,
-  "today_scanned": 130,
+  "today_scanned": 127,
   "category_counts": {
     "开源模型": 35,
-    "编程开发": 36,
-    "自动化": 15,
-    "本地工具": 3,
-    "AI Agent": 81,
+    "编程开发": 35,
+    "AI Agent": 82,
     "搜索研究": 8,
     "音频工具": 12,
+    "自动化": 13,
     "图像生成": 18,
-    "数据分析": 4,
+    "数据分析": 5,
     "写作办公": 1,
     "商业与营销": 2,
+    "本地工具": 2,
     "视频生成": 1
   },
   "source_counts": {
     "Hugging Face": 65,
-    "GitHub": 62,
-    "Product Hunt": 89
+    "Product Hunt": 89,
+    "GitHub": 60
   },
-  "open_source_ratio": 0.9847,
+  "open_source_ratio": 0.9845,
   "free_ratio": 1.0,
   "top_scored": [
     {
@@ -39,18 +39,18 @@
       "score": 84.4
     },
     {
-      "id": "huggingface-xiaomimimo-mimo-v2-6-flash-rl",
-      "name": "MiMo-V2.6-Flash-RL",
-      "score": 83.8
-    },
-    {
       "id": "github-thedotmack-claude-mem",
       "name": "claude-mem",
       "score": 83.8
     },
     {
-      "id": "github-alibaba-open-code-review",
-      "name": "open-code-review",
+      "id": "github-xerj-org-xerj",
+      "name": "xerj",
+      "score": 83.7
+    },
+    {
+      "id": "github-ruvnet-ruflo",
+      "name": "ruflo",
       "score": 83.7
     }
   ],

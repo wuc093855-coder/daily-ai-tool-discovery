@@ -5,7 +5,14 @@
     <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/</link>
     <description>每天筛选 5 个真正值得关注的 AI 工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:26:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:36:43 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-24 每日 AI 工具精选</title>
+      <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
+      <guid isPermaLink="false">daily-ai-tools-2026-12-24</guid>
+      <description>今日精选：open-code-review、Nemotron-Labs-Cascade-3-30B-A3B、NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF、n8n、MusicXML Singer</description>
+      <pubDate>Thu, 24 Dec 2026 00:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>2026-12-23 每日 AI 工具精选</title>
       <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
@@ -96,13 +103,6 @@
       <guid isPermaLink="false">daily-ai-tools-2026-12-10</guid>
       <description>今日精选：LangBot、Ideogram-4.6-dev-Comfy、Nanbeige4.3-3B、locally-uncensored、camelRun by camelAI</description>
       <pubDate>Thu, 10 Dec 2026 00:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026-12-09 每日 AI 工具精选</title>
-      <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
-      <guid isPermaLink="false">daily-ai-tools-2026-12-09</guid>
-      <description>今日精选：ruflo、LangBot、cohere-transcribe-2.0、cohere-transcribe-2.0-nano、Amnify</description>
-      <pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
