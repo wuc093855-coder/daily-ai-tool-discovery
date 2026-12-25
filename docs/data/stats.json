@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T14:36:43+08:00",
+  "generated_at": "2026-12-25T14:50:24+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 214,
+  "total_tools": 216,
   "today_tools": 5,
-  "today_scanned": 127,
+  "today_scanned": 129,
   "category_counts": {
     "开源模型": 35,
-    "编程开发": 35,
-    "AI Agent": 82,
-    "搜索研究": 8,
+    "编程开发": 37,
+    "AI Agent": 80,
+    "搜索研究": 9,
     "音频工具": 12,
     "自动化": 13,
-    "图像生成": 18,
+    "图像生成": 19,
     "数据分析": 5,
     "写作办公": 1,
     "商业与营销": 2,
@@ -21,11 +21,11 @@
     "视频生成": 1
   },
   "source_counts": {
-    "Hugging Face": 65,
-    "Product Hunt": 89,
-    "GitHub": 60
+    "Hugging Face": 67,
+    "GitHub": 60,
+    "Product Hunt": 89
   },
-  "open_source_ratio": 0.9845,
+  "open_source_ratio": 0.9847,
   "free_ratio": 1.0,
   "top_scored": [
     {
@@ -61,11 +61,6 @@
       "growth": 3388
     },
     {
-      "id": "github-google-ax",
-      "name": "ax",
-      "growth": 2305
-    },
-    {
       "id": "github-heygen-com-hyperframes",
       "name": "hyperframes",
       "growth": 2118
@@ -79,6 +74,11 @@
       "id": "github-cloudflare-security-audit-skill",
       "name": "security-audit-skill",
       "growth": 2085
+    },
+    {
+      "id": "github-nvidia-auto-ontology",
+      "name": "auto-ontology",
+      "growth": 2015
     }
   ]
 }
