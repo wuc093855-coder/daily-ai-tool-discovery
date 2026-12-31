@@ -1,33 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T15:04:00+08:00",
+  "generated_at": "2026-12-31T15:07:41+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 221,
+  "total_tools": 223,
   "today_tools": 5,
-  "today_scanned": 122,
+  "today_scanned": 129,
   "category_counts": {
-    "开源模型": 35,
     "音频工具": 13,
-    "编程开发": 39,
-    "AI Agent": 84,
+    "开源模型": 36,
+    "编程开发": 40,
+    "AI Agent": 83,
     "数据分析": 6,
     "自动化": 12,
     "写作办公": 1,
-    "图像生成": 19,
+    "图像生成": 20,
     "搜索研究": 7,
     "商业与营销": 2,
     "本地工具": 2,
     "视频生成": 1
   },
   "source_counts": {
-    "Hugging Face": 71,
     "GitHub": 61,
+    "Hugging Face": 73,
     "Product Hunt": 89
   },
-  "open_source_ratio": 0.9854,
+  "open_source_ratio": 0.9856,
   "free_ratio": 1.0,
   "top_scored": [
+    {
+      "id": "huggingface-vllm-sr-mobius-1-flash",
+      "name": "mobius-1-flash",
+      "score": 87.7
+    },
     {
       "id": "github-asgeirtj-system-prompts-leaks",
       "name": "system_prompts_leaks",
@@ -39,19 +44,14 @@
       "score": 84.4
     },
     {
+      "id": "huggingface-inclusionai-llada3-0-live",
+      "name": "LLaDA3.0-Live",
+      "score": 84.3
+    },
+    {
       "id": "github-thedotmack-claude-mem",
       "name": "claude-mem",
       "score": 83.8
-    },
-    {
-      "id": "github-xerj-org-xerj",
-      "name": "xerj",
-      "score": 83.7
-    },
-    {
-      "id": "github-ruvnet-ruflo",
-      "name": "ruflo",
-      "score": 83.7
     }
   ],
   "top_growth": [

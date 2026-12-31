@@ -5,7 +5,14 @@
     <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/</link>
     <description>每天筛选 5 个真正值得关注的 AI 工具。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:04:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:07:41 +0000</lastBuildDate>
+    <item>
+      <title>2026-12-31 每日 AI 工具精选</title>
+      <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
+      <guid isPermaLink="false">daily-ai-tools-2026-12-31</guid>
+      <description>今日精选：mobius-1-flash、LLaDA3.0-Live、Moltskin-Browser、impeccable、Ideogram Canvas</description>
+      <pubDate>Thu, 31 Dec 2026 00:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>2026-12-30 每日 AI 工具精选</title>
       <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
@@ -96,13 +103,6 @@
       <guid isPermaLink="false">daily-ai-tools-2026-12-18</guid>
       <description>今日精选：claude-code-best-practice、Gemma-4-31B-Persona-Voice-GGUF、DeepSeek-V4.1-Flash-1214-GGUF、passenger、Caramel-2</description>
       <pubDate>Fri, 18 Dec 2026 00:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>2026-12-17 每日 AI 工具精选</title>
-      <link>https://wuc093855-coder.github.io/daily-ai-tool-discovery/index.html#today</link>
-      <guid isPermaLink="false">daily-ai-tools-2026-12-17</guid>
-      <description>今日精选：claude-code-best-practice、DeepSeek-V4.1-Flash-1214-GGUF、DeepSeek-V4.1-Flash-1214-Uncensored、hyperframes、Nemotron 3.5 Decision</description>
-      <pubDate>Thu, 17 Dec 2026 00:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
