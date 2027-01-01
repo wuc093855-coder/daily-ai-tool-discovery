@@ -1,37 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:07:41+08:00",
+  "generated_at": "2027-01-01T15:30:10+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 223,
+  "total_tools": 224,
   "today_tools": 5,
-  "today_scanned": 129,
+  "today_scanned": 125,
   "category_counts": {
     "音频工具": 13,
-    "开源模型": 36,
-    "编程开发": 40,
-    "AI Agent": 83,
     "数据分析": 6,
+    "开源模型": 36,
     "自动化": 12,
+    "AI Agent": 84,
+    "编程开发": 39,
     "写作办公": 1,
     "图像生成": 20,
-    "搜索研究": 7,
+    "搜索研究": 8,
     "商业与营销": 2,
     "本地工具": 2,
     "视频生成": 1
   },
   "source_counts": {
-    "GitHub": 61,
+    "GitHub": 62,
     "Hugging Face": 73,
     "Product Hunt": 89
   },
-  "open_source_ratio": 0.9856,
+  "open_source_ratio": 0.9858,
   "free_ratio": 1.0,
   "top_scored": [
     {
+      "id": "huggingface-agnes-ai-agnes-3-1-flash",
+      "name": "Agnes-3.1-Flash",
+      "score": 89.6
+    },
+    {
       "id": "huggingface-vllm-sr-mobius-1-flash",
       "name": "mobius-1-flash",
-      "score": 87.7
+      "score": 86.8
     },
     {
       "id": "github-asgeirtj-system-prompts-leaks",
@@ -47,11 +52,6 @@
       "id": "huggingface-inclusionai-llada3-0-live",
       "name": "LLaDA3.0-Live",
       "score": 84.3
-    },
-    {
-      "id": "github-thedotmack-claude-mem",
-      "name": "claude-mem",
-      "score": 83.8
     }
   ],
   "top_growth": [
