@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T15:30:10+08:00",
+  "generated_at": "2027-01-02T14:57:38+08:00",
   "history_sufficient": true,
   "days": 90,
-  "total_tools": 224,
+  "total_tools": 223,
   "today_tools": 5,
-  "today_scanned": 125,
+  "today_scanned": 129,
   "category_counts": {
-    "音频工具": 13,
-    "数据分析": 6,
-    "开源模型": 36,
-    "自动化": 12,
-    "AI Agent": 84,
-    "编程开发": 39,
+    "开源模型": 35,
+    "AI Agent": 86,
+    "编程开发": 40,
+    "自动化": 11,
     "写作办公": 1,
     "图像生成": 20,
+    "音频工具": 13,
     "搜索研究": 8,
     "商业与营销": 2,
     "本地工具": 2,
+    "数据分析": 4,
     "视频生成": 1
   },
   "source_counts": {
-    "GitHub": 62,
-    "Hugging Face": 73,
+    "Hugging Face": 71,
+    "GitHub": 63,
     "Product Hunt": 89
   },
-  "open_source_ratio": 0.9858,
+  "open_source_ratio": 0.9857,
   "free_ratio": 1.0,
   "top_scored": [
     {
       "id": "huggingface-agnes-ai-agnes-3-1-flash",
       "name": "Agnes-3.1-Flash",
-      "score": 89.6
+      "score": 88.6
     },
     {
       "id": "huggingface-vllm-sr-mobius-1-flash",
       "name": "mobius-1-flash",
-      "score": 86.8
+      "score": 85.8
     },
     {
       "id": "github-asgeirtj-system-prompts-leaks",
